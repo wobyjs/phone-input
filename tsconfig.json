@@ -9,7 +9,7 @@
         "declarationDir": "./dist/types",
         "declarationMap": true,
         "disableSizeLimit": true,
-        "esModuleInterop": false,
+        "esModuleInterop": true,
         "forceConsistentCasingInFileNames": true,
         "inlineSourceMap": false,
         "inlineSources": false,
@@ -21,7 +21,7 @@
             "WebWorker"
         ],
         "module": "esnext",
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
         "newLine": "lf",
         "noEmitOnError": false,
         "noImplicitThis": true,
@@ -43,7 +43,6 @@
         "useUnknownInCatchVariables": true,
         "noImplicitAny": false,
         "noUncheckedIndexedAccess": false,
-        "baseUrl": ".",
         "typeRoots": [
             "types"
         ],
